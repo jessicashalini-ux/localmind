@@ -1,0 +1,76 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 4 0 R 6 0 R ] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 837 >>
+stream
+BT
+/F1 11 Tf
+50 760 Td
+15 TL
+(AURORA COMMUNITY CLINIC - OFFLINE AI & DATA PRIVACY POLICY) Tj
+T* (Policy Code: ACC-PRIV-2026 | Effective Date: January 15, 2026) Tj
+T* () Tj
+T* (1. ZERO-CLOUD PATIENT DATA MANDATE) Tj
+T* (All patient intake notes, diagnostic summaries, and billing transcripts MUST be) Tj
+T* (processed exclusively on local clinic workstations using offline LLMs \(Ollama\).) Tj
+T* (Staff are strictly prohibited from pasting patient identifiers into external) Tj
+T* (cloud AI APIs or web chatbots.) Tj
+T* () Tj
+T* (2. APPROVED LOCAL HARDWARE & MODELS) Tj
+T* (Clinic laptops with 16 GB RAM run llama3.2:3b \(Q4_K_M\) or qwen2.5:3b \(Q4_K_M\)) Tj
+T* (locally for rapid bilingual English and Tamil patient instruction drafting.) Tj
+T* (Workstations with 12 GB+ GPU VRAM may run llama3.1:8b \(Q5_K_M\) for deep triage.) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 779 >>
+stream
+BT
+/F1 11 Tf
+50 760 Td
+15 TL
+(AURORA COMMUNITY CLINIC - DATA RETENTION & AUDIT STANDARDS \(PAGE 2\)) Tj
+T* () Tj
+T* (3. LOCAL VECTOR DATABASE RETENTION SCHEDULE) Tj
+T* (Indexed clinic documents in ChromaDB are stored on encrypted local SSD storage.) Tj
+T* (Temporary intake PDFs must be cleared from the RAG index every 30 days.) Tj
+T* (Official medical compliance archives are retained locally for 7 years.) Tj
+T* () Tj
+T* (4. OFFLINE INCIDENT RESPONSE & VERIFICATION) Tj
+T* (Before processing confidential records, clinicians must verify the LocalMind) Tj
+T* (Offline Status Banner shows localhost-only \(127.0.0.1:11434\) with telemetry off.) Tj
+T* (For privacy audits or incident escalations, contact the Clinic Data Officer) Tj
+T* (at extension 4402 within 24 hours.) Tj
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000123 00000 n 
+0000000193 00000 n 
+0000000319 00000 n 
+0000001206 00000 n 
+0000001332 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2161
+%%EOF

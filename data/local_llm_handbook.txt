@@ -1,0 +1,26 @@
+LOCAL LLM ENGINEERING HANDBOOK (OFFLINE EDITION)
+Document ID: LM-HB-2026 | Version 2.1
+
+SECTION 1: WHY RUN LARGE LANGUAGE MODELS LOCALLY?
+Running Large Language Models (LLMs) locally hosts neural network weights directly on a personal laptop, desktop GPU, or on-premise workstation using runtimes such as Ollama, llama.cpp, or LM Studio.
+Three core advantages drive adoption:
+1. Strict Data Privacy: Prompts, source code, medical records, and legal contracts never leave localhost (127.0.0.1). There are no third-party logs, zero API telemetry, and no risk of cloud training-data retention.
+2. Offline Reliability: Once model weights and local embedding models are downloaded, inference works with zero internet connectivity (air-gapped labs, flights, field clinics, or during cloud outages).
+3. Zero Per-Token API Costs: After purchasing hardware, the only marginal operating cost is electricity (typically $0.01 to $0.05 per hour on consumer hardware), eliminating recurring cloud token bills.
+
+SECTION 2: QUANTIZATION (4-BIT, 5-BIT, AND 8-BIT GGUF)
+Uncompressed 16-bit floating-point (FP16) models store each parameter in 2 bytes. A 7-billion parameter model requires roughly 14 GB for weights alone, plus KV-cache and runtime overhead.
+Quantization compresses model weights into lower-precision integer representations with block-wise scaling factors:
+- Q8_0 (8-bit, ~8.5 bits/weight): Cuts memory nearly in half with negligible perplexity loss (<0.1%). Ideal when ample VRAM or RAM is available.
+- Q5_K_M (5-bit K-quant, ~5.68 bits/weight): Strong middle ground retaining ~98.4% of FP16 quality while saving ~64% weight memory.
+- Q4_K_M (4-bit K-quant, ~4.85 bits/weight): The industry default for consumer hardware. Reduces an 8B model from ~16 GB down to ~4.9 GB of weights while retaining ~97% of baseline quality.
+- Q2_K (2-bit extreme): Shrinks memory dramatically but causes severe reasoning degradation and repetition; not recommended for production RAG.
+
+SECTION 3: HARDWARE LIMITS AND TRADE-OFFS
+Token generation (decode phase) is memory-bandwidth bound because every generated token streams the entire model's weights from VRAM or system RAM.
+- Full GPU VRAM fit delivers the fastest speeds (40-150 tokens/sec on RTX 4060-4090 GPUs).
+- CPU-only execution on 16 GB laptop DDR4/DDR5 RAM runs 2B-8B Q4 models reliably at 6-20 tokens/sec, which is comfortable for interactive reading.
+- Key Trade-offs: Local 2B-8B quantized models cannot match the deepest multi-step reasoning or massive world knowledge of frontier 100B-1T+ cloud models, and long context windows (32K-128K tokens) rapidly consume memory via the KV cache.
+
+SECTION 4: TAMIL SUMMARY (தமிழ் சுருக்கம்)
+தனியார் ஆஃப்லைன் AI (Local LLM) உங்கள் கணினியிலேயே இயங்குவதால் தரவு பாதுகாப்பு 100% உறுதி செய்யப்படுகிறது. இணைய இணைப்பு இல்லாமலும், API கட்டணம் இல்லாமலும் Q4_K_M போன்ற 4-bit quantization மூலம் சாதாரண கணினிகளிலும் AI மாடல்களை இயக்கலாம்.

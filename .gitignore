@@ -1,0 +1,22 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches & pytest
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Local runtime databases & generated exports
+.chroma_db/
+localmind.zip
+localmind_for_claude.md
+localmind/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

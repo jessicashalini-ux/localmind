@@ -1,0 +1,62 @@
+[
+  {
+    "id": "p01_quant_basics",
+    "category": "Technical Explanation",
+    "language": "English",
+    "prompt": "Explain in 3 concise bullet points how 4-bit quantization (Q4_K_M) reduces LLM memory usage compared to FP16 and what quality trade-off it introduces."
+  },
+  {
+    "id": "p02_privacy_benefits",
+    "category": "Privacy & Offline",
+    "language": "English",
+    "prompt": "Why would a hospital or law firm prefer running a local offline LLM instead of sending documents to a cloud API? Give 3 concrete reasons."
+  },
+  {
+    "id": "p03_code_chunker",
+    "category": "Code Generation",
+    "language": "English",
+    "prompt": "Write a clean Python function `chunk_text(text: str, size: int = 500, overlap: int = 50) -> list[str]` that splits text into overlapping character chunks."
+  },
+  {
+    "id": "p04_json_extract",
+    "category": "Structured Output",
+    "language": "English",
+    "prompt": "Return ONLY a valid JSON object with keys `model`, `quantization`, `vram_gb`, and `offline` for an 8B parameter model running at Q4_K_M needing 6.5 GB VRAM."
+  },
+  {
+    "id": "p05_reasoning_math",
+    "category": "Reasoning",
+    "language": "English",
+    "prompt": "A 7B model in FP16 takes roughly 14 GB of weights. If 4-bit Q4_K_M uses ~4.85 bits per weight, approximately how many GB do the quantized weights need? Show the formula briefly."
+  },
+  {
+    "id": "p06_rag_summary",
+    "category": "Summarization",
+    "language": "English",
+    "prompt": "Summarize how Retrieval-Augmented Generation (RAG) reduces hallucinations in local small language models in 4 short sentences."
+  },
+  {
+    "id": "p07_hardware_bottleneck",
+    "category": "Hardware Analysis",
+    "language": "English",
+    "prompt": "Why does token generation speed (tokens/sec) drop sharply when a local LLM spills over from GPU VRAM into system CPU RAM?"
+  },
+  {
+    "id": "p08_tradeoffs",
+    "category": "Trade-off Evaluation",
+    "language": "English",
+    "prompt": "Compare running a local 3B-8B quantized LLM against a frontier cloud LLM across 4 dimensions: privacy, offline access, cost, and reasoning accuracy."
+  },
+  {
+    "id": "p09_tamil_local_ai",
+    "category": "Multilingual (Tamil)",
+    "language": "Tamil",
+    "prompt": "தனியார் ஆஃப்லைன் AI (Local LLM) பயன்படுத்துவதால் கிடைக்கும் 3 முக்கிய நன்மைகளை தமிழில் சுருக்கமாக எழுதுங்கள்."
+  },
+  {
+    "id": "p10_tamil_quantization",
+    "category": "Multilingual (Tamil)",
+    "language": "Tamil",
+    "prompt": "4-bit quantization என்றால் என்ன? அது சாதாரண கணினியில் AI மாடலை இயக்க எப்படி உதவுகிறது என்பதை எளிய தமிழில் 3 வரிகளில் விளக்குங்கள்."
+  }
+]
